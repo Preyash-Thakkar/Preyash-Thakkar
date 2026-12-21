@@ -1,62 +1,37 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0089D6&height=150&section=header&text=Preyash%20Thakkar&fontSize=50&fontAlignY=35&fontColor=ffffff" />
-  
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=0089D6&center=true&vCenter=true&width=600&lines=Full+Stack+Software+Engineer;Backend+%26+Cloud+Engineering;Real-Time+Communication+Systems;Hardware-Integrated+Software" alt="Typing SVG" /></a>
-</div>
+# Preyash Thakkar
 
-<br><br>
+**Backend & Systems Engineer** · Distributed Systems, Cloud Infrastructure & Hardware Integration  
+[Portfolio](https://preyash-thakkar.vercel.app/) · [LinkedIn](https://linkedin.com/in/preyash-thakkar-08247a249) · [preyashthakkar18@gmail.com](mailto:preyashthakkar18@gmail.com)
 
-## Professional Summary
+---
 
-Full Stack Software Engineer with 2+ years across MERN applications, real-time communication systems, cloud infrastructure, and hardware-integrated software. Experience spanning Node.js, MongoDB, React, WebSockets, Redis, RabbitMQ, AWS and Azure.
+Backend Engineer at **WeHear Innovations** (previously **Marwiz Tech**) with 2+ years of production experience across multi-service Node.js architectures, event-driven audio and messaging pipelines, cloud infrastructure, and BLE-connected hardware.
 
-- **Backend & Cloud Infrastructure:** Planned and provisioned Azure VM capacity for 15 to 20 independent Node.js services, configured Nginx and PM2, and established GitHub Actions deployment workflows. Experienced with AWS services including EC2, Route 53, CloudWatch, and SNS.
-- **Real-Time Systems & Messaging:** Core developer for a real-time event translation platform deployed at the BNI Global Convention in Hawaii, implementing WebSocket multiplexing. Engineered distributed advertising systems using RabbitMQ to deliver media schedules.
-- **Data & Architecture:** Designed backend data flows and multi-collection MongoDB data models covering vendor raw-material IQC, dynamic BOMs, and hardware traceability. Implemented Redis-based aggregation and caching for tracking distributed device metrics.
-- **Hardware Integration:** Built backend and device-integration logic for an audiometer using Web Bluetooth (BLE) with ESP32 and Nordic nRF hardware.
+### Production Systems & Architecture
 
-<br><br>
+- **WeConverse: Live Event Translation Engine**  
+  Core developer on [weconverse.in](https://weconverse.in/), designing the WebSocket multiplexing engine and backend architecture that routes live audio chunks through Speech-to-Text (STT) and Neural Machine Translation (NMT) pipelines. Deployed at the **BNI Global Convention 2024 (Hawaii)**, **National Urban Conclave 2025**, and **ICEVI World Conference**.
 
-## Technical Skills
+- **WeHear: Device Ecosystem, Traceability & BLE Audiometry**  
+  Core developer on **WeConfigPro** for fitting, tuning, and calibrating WeHear medical devices. Architected an end-to-end Inventory Management System enforcing strict hardware traceability, from raw-material IQC and dynamic BOMs through SKD/SFG stages to BoxID QA. Building a MERN + Web Bluetooth (BLE) audiometer orchestrating pure-tone DSP pipelines on **ESP32** and **Nordic nRF** hardware, alongside long-form audio analysis tooling.
 
-### Backend & Cloud Engineering
-<p align="left">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=socketdotio&logoColor=white" />
-  <img src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
-  <img src="https://img.shields.io/badge/Microsoft_Azure-0089D6?style=for-the-badge&logo=microsoftazure&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-</p>
+- **Cloud Infrastructure & Service Operations**  
+  Migrated production workloads from Railway to a containerized **Azure** environment, capacity-planning and running 15–20 independent Node.js services behind **Nginx** and **PM2** with automated **GitHub Actions** CI/CD. Managed AWS infrastructure across EC2, Route 53, CloudWatch, and SNS.
 
-### Databases & Messaging
-<p align="left">
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-</p>
+- **Edge Media Scheduling & Telemetry**  
+  Re-architected an offline-first edge advertising network from fragile WebSockets to a resilient **RabbitMQ** manifest-delivery pipeline, paired with **Redis** caching and aggregation for distributed playback analytics.
 
-<br><br>
+### Stack
 
-## GitHub Analytics
+| Area | Technologies |
+| --- | --- |
+| **Backend & Runtime** | Node.js, Express.js, Python, WebSockets, React |
+| **Data & Messaging** | MongoDB, Redis, RabbitMQ, MySQL |
+| **Cloud & Ops** | Microsoft Azure, AWS (EC2, Route 53, CloudWatch, SNS), Docker, Nginx, PM2, Linux, GitHub Actions |
+| **Hardware & Protocols** | Web Bluetooth (BLE), ESP32, Nordic nRF |
 
-<div align="center">
-  <p><img src="https://komarev.com/ghpvc/?username=Preyash-Thakkar&label=Profile%20Views&color=0089D6&style=flat-square" alt="Profile Views" /></p>
-  <br/>
-  <img src="https://github-stats-alpha.vercel.app/api?username=Preyash-Thakkar&cc=0D1117&tc=A9B1D6&ic=7AA2F7&bc=0D1117" alt="GitHub Stats" />
-  <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Preyash-Thakkar&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
-  <br/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Preyash-Thakkar&theme=tokyonight" alt="Top Languages" />
-</div>
+---
 
-<br><br>
+<sub>B.Tech in Computer Science, PDEU (9.19/10 CGPA) · ISO 13485:2016 Trained</sub>
 
-## Contact
-<p align="center">
-  <a href="https://linkedin.com/in/preyash-thakkar-08247a249"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://preyash-thakkar.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:preyashthakkar18@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+
