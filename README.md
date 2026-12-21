@@ -5,24 +5,28 @@
 
 > Backend Engineer at **WeHear Innovations** (previously **Marwiz Tech**) with 2+ years of production experience across multi-service Node.js architectures, event-driven audio and messaging pipelines, cloud infrastructure, and BLE-connected hardware.
 
-### Production Systems
+### Production Systems & Architecture
 
-| System | Architecture & Impact | Core Stack |
-| --- | --- | --- |
-| **WeConverse**<br/><sub>[weconverse.in](https://weconverse.in/)</sub> | WebSocket multiplexing engine routing live audio chunks through STT and NMT pipelines. Deployed at **BNI Global Convention 2024 (Hawaii)**, **National Urban Conclave 2025**, and **ICEVI World Conference**. | `Node.js` `WebSockets` `STT / NMT` `Docker` |
-| **WeHear Ecosystem**<br/><sub>WeConfigPro &amp; Traceability</sub> | Core developer on **WeConfigPro** (device fitting, tuning, and calibration). Architected an end-to-end IMS enforcing hardware traceability from raw-material IQC and dynamic BOMs through SKD/SFG to BoxID QA. | `Node.js` `MongoDB` `React` `ISO 13485` |
-| **BLE Audiometry**<br/><sub>Hardware &amp; Speech AI</sub> | MERN + Web Bluetooth (BLE) audiometer orchestrating pure-tone DSP pipelines on **ESP32** and **Nordic nRF** hardware, plus long-form audio analysis tooling. | `Web BLE` `ESP32` `Nordic nRF` `Node.js` |
-| **Cloud Infrastructure**<br/><sub>Azure &amp; AWS Ops</sub> | Migrated workloads from Railway to containerized **Azure** VMs, running 15–20 independent Node.js services behind Nginx and PM2 with GitHub Actions CI/CD, alongside AWS production ops. | `Azure` `AWS` `Docker` `Nginx` `PM2` `GitHub Actions` |
-| **Edge Media Network**<br/><sub>Offline-First Delivery</sub> | Re-architected an edge advertising network from fragile WebSockets to a resilient **RabbitMQ** manifest-delivery pipeline with **Redis** aggregation for distributed playback metrics. | `RabbitMQ` `Redis` `Node.js` `MongoDB` |
+- **WeConverse: Live Event Translation Engine**  
+  Core developer on [weconverse.in](https://weconverse.in/), designing the WebSocket multiplexing engine and backend architecture that routes live audio chunks through Speech-to-Text (STT) and Neural Machine Translation (NMT) pipelines. Deployed at the **BNI Global Convention 2024 (Hawaii)**, **National Urban Conclave 2025**, and **ICEVI World Conference**.
 
-### Technical Stack
+- **WeHear: Device Ecosystem, Traceability & BLE Audiometry**  
+  Core developer on **WeConfigPro** for fitting, tuning, and calibrating WeHear medical devices. Architected an end-to-end Inventory Management System enforcing strict hardware traceability, from raw-material IQC and dynamic BOMs through SKD/SFG stages to BoxID QA. Building a MERN + Web Bluetooth (BLE) audiometer orchestrating pure-tone DSP pipelines on **ESP32** and **Nordic nRF** hardware, alongside long-form audio analysis tooling.
+
+- **Cloud Infrastructure & Service Operations**  
+  Migrated production workloads from Railway to a containerized **Azure** environment, capacity-planning and running 15–20 independent Node.js services behind **Nginx** and **PM2** with automated **GitHub Actions** CI/CD. Managed AWS infrastructure across EC2, Route 53, CloudWatch, and SNS.
+
+- **Edge Media Scheduling & Telemetry**  
+  Re-architected an offline-first edge advertising network from fragile WebSockets to a resilient **RabbitMQ** manifest-delivery pipeline, paired with **Redis** caching and aggregation for distributed playback analytics.
+
+### Stack
 
 | Area | Technologies |
 | --- | --- |
-| **Backend & Runtime** | `Node.js` `Express.js` `Python` `WebSockets` `React` |
-| **Data & Messaging** | `MongoDB` `Redis` `RabbitMQ` `MySQL` |
-| **Cloud & Ops** | `Microsoft Azure` `AWS (EC2, Route 53, CloudWatch, SNS)` `Docker` `Nginx` `PM2` `Linux` `GitHub Actions` |
-| **Hardware & Protocols** | `Web Bluetooth (BLE)` `ESP32` `Nordic nRF` |
+| **Backend & Runtime** | Node.js, Express.js, Python, WebSockets, React |
+| **Data & Messaging** | MongoDB, Redis, RabbitMQ, MySQL |
+| **Cloud & Ops** | Microsoft Azure, AWS (EC2, Route 53, CloudWatch, SNS), Docker, Nginx, PM2, Linux, GitHub Actions |
+| **Hardware & Protocols** | Web Bluetooth (BLE), ESP32, Nordic nRF |
 
 ---
 
